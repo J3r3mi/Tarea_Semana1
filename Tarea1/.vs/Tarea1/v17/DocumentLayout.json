@@ -1,0 +1,79 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\OneDrive\\Documentos\\Tarea1\\Tarea1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{165D1014-49AD-4A60-8B03-7F6BAB537A97}|Tarea1\\Tarea1.csproj|c:\\users\\hp\\onedrive\\documentos\\tarea1\\tarea1\\tarea1\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{165D1014-49AD-4A60-8B03-7F6BAB537A97}|Tarea1\\Tarea1.csproj|solutionrelative:tarea1\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{165D1014-49AD-4A60-8B03-7F6BAB537A97}|Tarea1\\Tarea1.csproj|c:\\users\\hp\\onedrive\\documentos\\tarea1\\tarea1\\tarea1\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{165D1014-49AD-4A60-8B03-7F6BAB537A97}|Tarea1\\Tarea1.csproj|solutionrelative:tarea1\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{165D1014-49AD-4A60-8B03-7F6BAB537A97}|Tarea1\\Tarea1.csproj|c:\\users\\hp\\onedrive\\documentos\\tarea1\\tarea1\\tarea1\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{165D1014-49AD-4A60-8B03-7F6BAB537A97}|Tarea1\\Tarea1.csproj|solutionrelative:tarea1\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Documentos\\Tarea1\\Tarea1\\Tarea1\\Pages\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "Tarea1\\Pages\\Index.cshtml.cs",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\Documentos\\Tarea1\\Tarea1\\Tarea1\\Pages\\Index.cshtml.cs",
+              "RelativeToolTip": "Tarea1\\Pages\\Index.cshtml.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAmwCUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T13:47:41.38Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Documentos\\Tarea1\\Tarea1\\Tarea1\\Pages\\Index.cshtml",
+              "RelativeDocumentMoniker": "Tarea1\\Pages\\Index.cshtml",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\Documentos\\Tarea1\\Tarea1\\Tarea1\\Pages\\Index.cshtml",
+              "RelativeToolTip": "Tarea1\\Pages\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-09T13:44:59.339Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Documentos\\Tarea1\\Tarea1\\Tarea1\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "Tarea1\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\Documentos\\Tarea1\\Tarea1\\Tarea1\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "Tarea1\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-01-09T13:42:23.831Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

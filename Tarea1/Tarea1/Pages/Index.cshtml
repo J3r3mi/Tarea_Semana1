@@ -1,0 +1,41 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Mi Web";
+}
+
+<header>
+    <h1>Mi Web</h1>
+    <p>Nombre: Jeremías</p>
+</header>
+
+<section>
+    <h2>Sobre mí</h2>
+    <p>
+        Soy estudiante universitario de 21 años y estoy aprendiendo HTML, CSS y programación
+        del lado del servidor.
+    </p>
+</section>
+
+<section>
+    <h2>Calculadora</h2>
+
+    <form method="post">
+        <input type="number" name="Num1" placeholder="Número 1" required />
+        <input type="number" name="Num2" placeholder="Número 2" required />
+
+        <select name="Operacion">
+            <option value="suma">Suma</option>
+            <option value="resta">Resta</option>
+            <option value="multiplicacion">Multiplicación</option>
+            <option value="division">División</option>
+        </select>
+
+        <button type="submit">Calcular</button>
+    </form>
+
+    @if (Model.MostrarResultado)
+    {
+        <h3>Resultado: @Model.Resultado</h3>
+    }
+</section>
